@@ -3,49 +3,49 @@ icon: lucide/laptop-minimal-check
 ---
 # :lucide-laptop-minimal: My "setup" 
    27/nov/26
-!!! note "Read this first"
-    This is my personal experience, not a recommendation for everyone.
-    What works for me depends on my threat model and my tolerance for friction.
+!!! note "Leer primero"
+    Esta es mi experiencia personal, no una recomendación directa para todos.
+    Lo que funciona mejor para mí depende de mi modelo de amenazas y de mi tolerancia a la fricción.    
 
 ## :simple-grapheneos: Graphene OS - Pixel 7
 
-Graphene OS, the most secure and private mobile operating system you can get. I started using Graphene in mid-2025 with a used Pixel 7 that I bought specifically to run this OS. I’ve been using it as my primary phone ever since and have grown quite attached to it, even though I plan to get a Pixel 8+ (and if you’re thinking of using Graphene OS, I recommend you do the same), since the Pixel 7 lacks MTE and its update support is “almost” over.
+Graphene OS, el sistema operativo móvil más seguro y privado disponible hoy en día. Comencé a usar GrapheneOS a mediados de 2025 en un Pixel 7 usado que conseguí exclusivamente para instalar este sistema. Hoy lo utilizo como mi teléfono principal y le he tomado mucho cariño, aunque planeo cambiar a un Pixel 8 o superior —y si tienes pensado probar GrapheneOS, te recomiendo lo mismo—, ya que el Pixel 7 carece de MTE (Memory Tagging Extension) y su ciclo de soporte oficial está cerca de terminar.
 
-**Interesting features that GOS has that other AOSP-based operating systems don't:**
+**Funciones interesantes que tiene GrapheneOS y que otros sistemas operativos basados en AOSP no ofrecen**
 
-   -[:simple-googleplay:]**Sandboxed & Optional Play Services:** One of the first things I liked about GOS is that it lets you choose whether or not to use Google’s services and its store, and if you need or want to use them, they install just like any other app that is, without elevated privileges. 
+   -[:simple-googleplay:]**Sandboxed y opcionales servicios de Google:** Una de las primeras cosas que me gustó de GrapheneOS es que te permite elegir si quieres usar o no los servicios de Google y la Play Store; y si los necesitas o decides usarlos, se instalan como cualquier otra aplicación, es decir, sin privilegios elevados del sistema. 
 
 !!! tip 
-    Unless your threat model calls for it, I recommend using the Google Play Store-it’s one of the most secure app stores you can use. Someday I’ll talk about why not everything from Google is actually bad.
+    A menos que tu modelo de amenazas exija evitarla, recomiendo usar Google Play Store: es una de las tiendas de aplicaciones más seguras que puedes utilizar. Algún día hablaré sobre por qué no todo lo que viene de Google es realmente malo.
 
-   -[:lucide-shredder:]**Duress PIN/Password:** This is a very interesting feature (and if you're interested in these topics, you've probably already heard some news about it) that lets you set a PIN or passcode; when you enter it, your phone irreversibly deletes all your data, which in certain situations can be a crucial last resort.
+   -[:lucide-shredder:]**Duress PIN/Password:** Esta es una función muy interesante (y si sigues de cerca estos temas, probablemente ya hayas escuchado noticias sobre ella) que te permite configurar un PIN o contraseña secundaria. Al ingresarla, el teléfono borra todos tus datos de forma irreversible, lo que en determinadas situaciones puede ser un último recurso crucial.
 
-   -[:simple-googlechrome:]**Vanadium:** Does it really need an introduction? The best description of this browser is the one provided by the project itself: "Vanadium is a hardened variant of Chromium providing enhanced privacy and security, similar to how GrapheneOS compares to AOSP.", in my opinion (and that of many others) this browser is the best you can get.
+   -[:simple-googlechrome:]**Vanadium:** ¿De verdad necesita presentación? La mejor descripción de este navegador la da el propio proyecto: «Vanadium es una variante endurecida de Chromium que ofrece mayor privacidad y seguridad, de forma similar a como GrapheneOS se compara con AOSP». En mi opinión (y en la de muchos otros), es el mejor navegador móvil que puedes tener.
 
-**Downsides of Graphene OS in Daily Use**
+**Desventajas de GOS como sistema de uso diario.**
 
-   -[:lucide-landmark:]**Online Banking Apps:** Usually, when someone online recommends Graphene OS, the first concern or question is whether banking apps are compatible. This hasn’t been an issue for me, since my banks are fully compatible with Graphene OS. It’s important to note that if your banking app isn’t compatible with Graphene OS, it’s **not** the project’s fault it’s because the bank or similar entity has explicitly blocked it, For example, the only app I can’t use is my brokerage app; however, after sending them an email, they told me it wasn’t intentional and they’re already fixing it (at least now I can use it on the web without any problems).
+   -[:lucide-landmark:]**Apps bancarias:** Normalmente, cuando alguien en línea recomienda GrapheneOS, lo primero que se cuestiona o pregunta es la compatibilidad con las apps bancarias. En mi caso esto no ha sido un problema, ya que mis bancos funcionan perfectamente en GrapheneOS. Ahora bien, hay que dejar en claro que si tu aplicación bancaria no funciona en GrapheneOS, no es culpa del proyecto, sino que está bloqueada explícitamente por el propio banco (por ejemplo, mediante restricciones de Play Integrity). En mi experiencia, la única aplicación que no puedo usar es la de mi bróker; sin embargo, tras enviarles un correo me comentaron que no fue intencional y que ya están trabajando para solucionarlo (al menos por ahora puedo operarlo desde su versión web sin problemas). 
 
 ## :simple-qubesos: Qubes OS - Thinkpad T480s
 
-Qubes OS is an operating system whose entire architecture is based on the principle of security through compartmentalization, using VMs called Qubes. There are typically two types of VMs: templates and AppsVMs. AppsVMs are based on a template; however, an AppsVM cannot write to the template, while the template can write to the AppsVM, This ensures that if an AppVM is compromised, it cannot compromise other AppVMs using the same template. I currently use Qubes OS as my daily driver on a T480s, which I plan to replace in a few months with a model that still receives firmware updates. However, the reason I chose it is because it works out of the box with Qubes.
+Qubes OS es un sistema operativo cuya arquitectura completa se basa en el principio de seguridad mediante compartimentación, utilizando máquinas virtuales aisladas llamadas qubes. Dos de los tipos principales de máquinas virtuales son las TemplateVMs (plantillas) y las AppVMs. Las AppVMs se basan en una plantilla; sin embargo, una AppVM no puede escribir ni modificar su plantilla subyacente, ya que solo los cambios realizados directamente dentro de la plantilla se propagan a las AppVMs basadas en ella. Este diseño garantiza que, si una AppVM resulta comprometida, no pueda infectar la plantilla ni comprometer otras AppVMs que compartan esa misma base. Actualmente uso Qubes OS como mi sistema principal en una ThinkPad T480s, equipo que planeo reemplazar en unos meses por un modelo más reciente que aún reciba actualizaciones de firmware, aunque originalmente la elegí porque funciona out of the box (sin configuraciones adicionales) con Qubes.
 
 **Interesting Features and Implementations of Qubes OS**
 
-   -[:lucide-hard-drive:]**Ultra-lightweight templates and AppVMs:** Unlike VirtualBox, where cloning a machine duplicates the entire system, Qubes separates the software from your data. Multiple VMs share the same read-only template, so having ten isolated environments takes up barely as much disk space as your personal files. Although many Type 2 hypervisors DO allow something similar, it’s not as easy to achieve; in Qubes, however, it’s available right out of the box.
+   -[:lucide-hard-drive:]**Templates y AppVMs ultra ligeras:** A diferencia de VirtualBox (donde clonar una máquina duplica todo el sistema operativo), Qubes separa el software de tus datos. Múltiples VMs comparten una misma plantilla de solo lectura, por lo que tener diez entornos aislados apenas ocupa en disco el espacio de tus archivos personales. Aunque muchos hipervisores de tipo 2 sí permiten lograr algo similar (mediante clones enlazados o instantáneas), configurarlo y mantenerlo no es tan sencillo ni viene integrado de forma nativa.
    
-   -[:lucide-shield-check:]**Global clipboard with isolation:** Each virtual machine has its own isolated clipboard so that no malware can spy on what you copy. To transfer text between them, you must use a specific key combination (Ctrl + Shift + C/V) that clears the global buffer immediately after use.
+   -[:lucide-shield-check:]**Portapapeles global con "aduana":** Cada máquina virtual tiene su propio portapapeles aislado, lo que impide que el malware en un qube espíe lo que copias en otro. Para transferir texto entre ellos, debes usar explícitamente una combinación de teclas específica (Ctrl + Shift + C / Ctrl + Shift + V), la cual vacía automáticamente el búfer global inmediatamente después de pegarlo.
 
-**Disadvantages and Limitations of Qubes OS**
+**Desventajas y limitaciones de Qubes OS**
 
-   -[:lucide-book-search:]**Steep learning curve and limited support:** If something goes wrong in VirtualBox, you can fix it using a user-friendly graphical interface or by reinstalling the program. In Qubes OS, troubleshooting network errors, USB device issues, or failed updates usually requires solid knowledge of the Linux terminal and an understanding of its internal permission architecture. Personally, even though I’ve been using Qubes for almost a year now, I still consider myself a beginner.
+   -[:lucide-book-search:]**Curva de aprendizaje pronunciada y soporte limitado:** Si algo sale mal en VirtualBox, por lo general puedes solucionarlo mediante una interfaz gráfica amigable o simplemente reinstalando el programa. En Qubes OS, resolver errores de red, problemas con dispositivos USB o actualizaciones fallidas suele requerir un manejo sólido de la terminal de Linux y comprender su arquitectura interna de permisos. En lo personal, aunque llevo casi un año usando Qubes, todavía me considero un principiante.
 
 ## :lucide-lock-keyhole: Secureblue - Dell Inspiron 3515
 
-Secureblue is a security-focused Linux operating system for desktops and servers. Secureblue’s goal is to maximize the security that Linux can offer desktop and server users; since Linux lacks many security features and implementations, Secureblue aims to at least mitigate some of the security vulnerabilities that a Linux user might face. Personally, I see Secureblue as a little brother to Graphene OS; although it doesn’t offer the same level of security as its “big brother,” compared to other Linux-based desktop operating systems, Secureblue truly makes an effort to improve security. As they say: Secureblue is recommended for people who want Linux first and security second.
+Secureblue es un sistema operativo basado en Linux enfocado en la seguridad para escritorios y servidores. Su objetivo es llevar al máximo la seguridad que Linux puede ofrecer; dado que las distribuciones tradicionales de Linux carecen de muchas mitigaciones modernas y funciones de seguridad, Secureblue busca reducir esa brecha y mitigar las vulnerabilidades a las que suele enfrentarse un usuario de Linux. En lo personal, lo veo como el «hermano menor» de GrapheneOS: aunque no alcanza el mismo nivel de seguridad arquitectónica que su hermano mayor, en comparación con otros sistemas de escritorio basados en Linux hace un esfuerzo real por endurecer el sistema. Como dice el propio proyecto: "Secureblue se recomienda para quienes buscan primero Linux y en segundo lugar seguridad".
 
-**Interesting features of Secureblue that other Linux desktop operating systems don't have—or that most don't have:**
+**Funciones interesantes de Secureblue que otros sistemas Linux de escritorio no tienen (o que la mayoría no incluyen):**
 
-   -[:simple-googlechrome:] **Trivalent:** Like Graphene OS, Secureblue has its own browser, which as I mentioned in my post about Graphene OS is one of the best browsers you can use if you're on a Linux desktop; it's inspired by Vanadium.
+   -[:simple-googlechrome:] **Trivalent:** Al igual que GrapheneOS, Secureblue tiene su propio navegador (el cual, como mencioné en mi entrada sobre GrapheneOS, es uno de los mejores navegadores que puedes usar en un escritorio Linux) y está inspirado en Vanadium.
 
-   -[:lucide-shield-check:] **Security by default and out-of-the-box hardening:** Personally, this is what I like most about Secureblue: compared to most Linux-based operating systems, Secureblue lets you perform additional hardening (on top of what it ALREADY INCLUDES) without having to spend time researching and testing all it takes is a single command.
+   -[:lucide-shield-check:] **Seguridad por default y hardening out-of-the-box:** En lo personal, esto es lo que más me gusta de Secureblue: en comparación con la mayoría de los sistemas operativos basados en Linux, te permite aplicar un endurecimiento adicional (encima de lo que ya incluye de fábrica) sin tener que invertir horas investigando y probando. Muchas veces basta con un solo comando.
