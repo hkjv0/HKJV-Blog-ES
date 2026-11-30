@@ -13,10 +13,19 @@ site_name = "HKJV Blog (ES)"
 nav = [
   { "Introducción" = "index.md" },
   { "Mi Setup" = "setup.md" },
+# Parte de las guías
+  { "Guias" = [
+    "guides/index.md",
+  { "Guia 1" = "guides/firstguide.md" },
+  ] },
+# Parte del blog
+ { "Blog" = ["blog/index.md"] },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
+
+[project.plugins.blog]
 
 [project.theme]
 # variant = "classic"
@@ -42,7 +51,7 @@ features = [
   # "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",
-  "navigation.sections",
+#  "navigation.sections",
   # "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",

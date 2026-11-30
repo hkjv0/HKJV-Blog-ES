@@ -1,7 +1,7 @@
 ---
 icon: lucide/laptop-minimal-check
 ---
-# :lucide-laptop-minimal: My "setup" 
+# :lucide-laptop-minimal: Mi "setup" 
    27/nov/26
 !!! note "Leer primero"
     Esta es mi experiencia personal, no una recomendación directa para todos.
@@ -9,7 +9,7 @@ icon: lucide/laptop-minimal-check
 
 ## :simple-grapheneos: Graphene OS - Pixel 7
 
-Graphene OS, el sistema operativo móvil más seguro y privado disponible hoy en día. Comencé a usar GrapheneOS a mediados de 2025 en un Pixel 7 usado que conseguí exclusivamente para instalar este sistema. Hoy lo utilizo como mi teléfono principal y le he tomado mucho cariño, aunque planeo cambiar a un Pixel 8 o superior —y si tienes pensado probar GrapheneOS, te recomiendo lo mismo—, ya que el Pixel 7 carece de MTE (Memory Tagging Extension) y su ciclo de soporte oficial está cerca de terminar.
+Graphene OS, el sistema operativo móvil más seguro y privado disponible hoy en día. Comencé a usar GrapheneOS a mediados de 2025 en un Pixel 7 usado que conseguí exclusivamente para instalar este sistema. Hoy lo utilizo como mi teléfono principal y le he tomado mucho cariño, aunque planeo cambiar a un Pixel 8 o superior (y si tienes pensado probar GrapheneOS, te recomiendo lo mismo), ya que el Pixel 7 carece de MTE (Memory Tagging Extension) y su ciclo de soporte oficial está cerca de terminar.
 
 **Funciones interesantes que tiene GrapheneOS y que otros sistemas operativos basados en AOSP no ofrecen**
 

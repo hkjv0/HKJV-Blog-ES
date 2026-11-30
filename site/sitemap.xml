@@ -4,6 +4,24 @@
         <loc>https://www.example.com/</loc>
       </url>
       <url>
+        <loc>https://www.example.com/blog/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/blog/2026/10/02/es-realmente-mejor-un-navegador-basado-en-chromium-que-uno-basado-en-firefox-gecko/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/blog/archive/2026/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/blog/category/browsers/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/guides/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/guides/firstguide/</loc>
+      </url>
+      <url>
         <loc>https://www.example.com/setup/</loc>
       </url>
 </urlset>
